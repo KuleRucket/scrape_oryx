@@ -115,6 +115,7 @@ Russia,Aircraft,166,0,0,30,196,2026-09-24
 Russia,Aircraft,169,0,0,31,200,2026-10-15
 Russia,Aircraft,175,0,0,30,205,2026-10-29
 Russia,Aircraft,178,0,0,30,208,2026-11-05
+Russia,Aircraft,178,0,0,31,209,2026-11-26
 Russia,All Types,0,0,0,0,0,2022-02-23
 Russia,All Types,769,224,587,30,1610,2022-03-19
 Russia,All Types,959,232,698,35,1924,2022-03-26
@@ -667,6 +668,7 @@ Russia,All Types,19201,1192,2842,1001,24236,2026-10-29
 Russia,All Types,19216,1192,2842,1001,24251,2026-11-05
 Russia,All Types,19240,1192,2842,1001,24275,2026-11-12
 Russia,All Types,19262,1192,2842,1010,24306,2026-11-19
+Russia,All Types,19276,1193,2842,1012,24323,2026-11-26
 Russia,Anti-Aircraft Guns,0,0,0,0,0,2022-02-23
 Russia,Anti-Aircraft Guns,0,0,0,0,0,2022-03-19
 Russia,Anti-Aircraft Guns,0,0,0,0,0,2022-03-26
@@ -1188,6 +1190,7 @@ Russia,Armoured Fighting Vehicles,1985,124,279,38,2426,2026-09-24
 Russia,Armoured Fighting Vehicles,1989,124,279,38,2430,2026-10-15
 Russia,Armoured Fighting Vehicles,1986,124,279,38,2427,2026-10-29
 Russia,Armoured Fighting Vehicles,1987,124,279,38,2428,2026-11-05
+Russia,Armoured Fighting Vehicles,1991,124,279,38,2432,2026-11-26
 Russia,Armoured Personnel Carriers,0,0,0,0,0,2022-02-23
 Russia,Armoured Personnel Carriers,24,14,38,0,76,2022-03-19
 Russia,Armoured Personnel Carriers,19,17,40,0,76,2022-03-26
@@ -1500,6 +1503,7 @@ Russia,Armoured Personnel Carriers,580,44,96,18,738,2026-08-20
 Russia,Armoured Personnel Carriers,580,44,97,18,739,2026-09-17
 Russia,Armoured Personnel Carriers,595,44,97,18,754,2026-09-24
 Russia,Armoured Personnel Carriers,597,44,97,18,756,2026-10-29
+Russia,Armoured Personnel Carriers,598,44,97,18,757,2026-11-26
 Russia,Artillery Support Vehicles And Equipment,28,2,23,0,53,2022-08-14
 Russia,Artillery Support Vehicles And Equipment,29,2,24,0,55,2022-09-13
 Russia,Artillery Support Vehicles And Equipment,29,2,25,0,56,2022-09-14
@@ -2075,6 +2079,7 @@ Russia,Engineering Vehicles And Equipment,463,62,159,51,735,2026-09-24
 Russia,Engineering Vehicles And Equipment,464,62,160,51,737,2026-10-15
 Russia,Engineering Vehicles And Equipment,467,62,160,51,740,2026-10-29
 Russia,Engineering Vehicles And Equipment,468,62,160,51,741,2026-11-19
+Russia,Engineering Vehicles And Equipment,469,62,160,51,742,2026-11-26
 Russia,Heavy Mortars,0,0,0,0,0,2022-02-23
 Russia,Heavy Mortars,0,0,0,0,0,2022-03-19
 Russia,Heavy Mortars,0,0,0,0,0,2022-03-26
@@ -2730,6 +2735,7 @@ Russia,Infantry Fighting Vehicles,5222,478,634,158,6492,2026-10-15
 Russia,Infantry Fighting Vehicles,5224,477,634,158,6493,2026-10-29
 Russia,Infantry Fighting Vehicles,5226,477,634,158,6495,2026-11-05
 Russia,Infantry Fighting Vehicles,5228,477,634,158,6497,2026-11-12
+Russia,Infantry Fighting Vehicles,5229,478,634,158,6499,2026-11-26
 Russia,Infantry Mobility Vehicles,0,0,0,0,0,2022-02-23
 Russia,Infantry Mobility Vehicles,29,5,16,2,52,2022-03-19
 Russia,Infantry Mobility Vehicles,36,5,20,2,63,2022-03-26
@@ -3219,6 +3225,7 @@ Russia,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]"
 Russia,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",11217,1037,1560,383,14197,2026-11-05
 Russia,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",11223,1037,1560,383,14203,2026-11-12
 Russia,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",11225,1037,1560,383,14205,2026-11-19
+Russia,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",11231,1038,1560,383,14212,2026-11-26
 Russia,Mine-Resistant Ambush Protected,0,0,0,0,0,2022-02-23
 Russia,Mine-Resistant Ambush Protected,4,3,0,0,7,2022-03-19
 Russia,Mine-Resistant Ambush Protected,4,3,0,0,7,2022-03-26
@@ -3559,6 +3566,7 @@ Russia,Naval Ships and Submarines,26,0,0,12,38,2026-08-20
 Russia,Naval Ships and Submarines,26,0,0,13,39,2026-08-27
 Russia,Naval Ships and Submarines,26,0,0,14,40,2026-09-24
 Russia,Naval Ships and Submarines,27,0,0,13,40,2026-10-15
+Russia,Naval Ships and Submarines,28,0,0,13,41,2026-11-26
 Russia,Radars,0,0,0,0,0,2022-02-23
 Russia,Radars,1,0,0,0,1,2022-03-19
 Russia,Radars,1,0,0,0,1,2022-03-26
@@ -3916,6 +3924,7 @@ Russia,Rocket and Missile Artillery,539,2,54,48,643,2026-10-29
 Russia,Rocket and Missile Artillery,541,2,54,48,645,2026-11-05
 Russia,Rocket and Missile Artillery,542,2,54,48,646,2026-11-12
 Russia,Rocket and Missile Artillery,547,2,54,48,651,2026-11-19
+Russia,Rocket and Missile Artillery,548,2,54,48,652,2026-11-26
 Russia,Self-Propelled Anti-Aircraft Guns,0,0,0,0,0,2022-02-23
 Russia,Self-Propelled Anti-Aircraft Guns,5,3,0,0,8,2022-03-19
 Russia,Self-Propelled Anti-Aircraft Guns,5,3,0,0,8,2022-03-26
@@ -4372,6 +4381,7 @@ Russia,Self-Propelled Artillery,891,7,108,54,1060,2026-10-15
 Russia,Self-Propelled Artillery,897,7,108,54,1066,2026-10-29
 Russia,Self-Propelled Artillery,898,7,108,54,1067,2026-11-12
 Russia,Self-Propelled Artillery,900,7,108,55,1070,2026-11-19
+Russia,Self-Propelled Artillery,903,7,108,55,1073,2026-11-26
 Russia,Surface-To-Air Missile Systems,0,0,0,0,0,2022-02-23
 Russia,Surface-To-Air Missile Systems,17,7,12,1,37,2022-03-19
 Russia,Surface-To-Air Missile Systems,20,7,12,1,40,2022-03-26
@@ -5134,6 +5144,7 @@ Russia,Tanks,3356,391,539,165,4451,2026-10-29
 Russia,Tanks,3359,391,539,165,4454,2026-11-05
 Russia,Tanks,3361,391,539,165,4456,2026-11-12
 Russia,Tanks,3363,391,539,165,4458,2026-11-19
+Russia,Tanks,3365,391,539,165,4460,2026-11-26
 Russia,Towed Artillery,0,0,0,0,0,2022-02-23
 Russia,Towed Artillery,4,5,23,2,34,2022-03-19
 Russia,Towed Artillery,8,5,26,2,41,2022-03-26
@@ -5405,6 +5416,7 @@ Russia,Towed Artillery,397,5,99,108,609,2026-09-17
 Russia,Towed Artillery,401,5,99,108,613,2026-09-24
 Russia,Towed Artillery,408,5,99,108,620,2026-10-29
 Russia,Towed Artillery,409,5,99,108,621,2026-11-05
+Russia,Towed Artillery,409,5,99,109,622,2026-11-26
 Russia,Trucks and similar vehicles,3713,52,562,104,4431,2026-05-14
 Russia,Trucks and similar vehicles,3766,52,562,107,4487,2026-06-04
 Russia,Trucks and similar vehicles,3782,52,562,108,4504,2026-06-11
@@ -5425,6 +5437,7 @@ Russia,Trucks and similar vehicles,4006,52,568,112,4738,2026-10-29
 Russia,Trucks and similar vehicles,4007,52,568,112,4739,2026-11-05
 Russia,Trucks and similar vehicles,4017,52,568,112,4749,2026-11-12
 Russia,Trucks and similar vehicles,4025,52,568,113,4758,2026-11-19
+Russia,Trucks and similar vehicles,4027,52,568,113,4760,2026-11-26
 Russia,"Trucks, Vehicles and Jeeps",0,0,0,0,0,2022-02-23
 Russia,"Trucks, Vehicles and Jeeps",305,59,154,15,533,2022-03-19
 Russia,"Trucks, Vehicles and Jeeps",361,59,174,16,610,2022-03-26
@@ -6646,6 +6659,7 @@ Ukraine,All Types,9689,692,1198,715,12294,2026-10-29
 Ukraine,All Types,9711,693,1198,718,12320,2026-11-05
 Ukraine,All Types,9736,693,1198,719,12346,2026-11-12
 Ukraine,All Types,9761,693,1199,723,12376,2026-11-19
+Ukraine,All Types,9775,693,1199,729,12396,2026-11-26
 Ukraine,Anti-Aircraft Guns,0,0,0,0,0,2022-02-23
 Ukraine,Anti-Aircraft Guns,0,0,0,0,0,2022-03-19
 Ukraine,Anti-Aircraft Guns,0,0,0,0,0,2022-03-26
@@ -7259,6 +7273,7 @@ Ukraine,Armoured Personnel Carriers,1105,152,165,46,1468,2026-10-29
 Ukraine,Armoured Personnel Carriers,1111,152,165,46,1474,2026-11-05
 Ukraine,Armoured Personnel Carriers,1114,152,165,46,1477,2026-11-12
 Ukraine,Armoured Personnel Carriers,1119,152,165,47,1483,2026-11-19
+Ukraine,Armoured Personnel Carriers,1126,152,165,47,1490,2026-11-26
 Ukraine,Artillery Support Vehicles And Equipment,4,0,6,1,11,2022-08-08
 Ukraine,Artillery Support Vehicles And Equipment,5,0,6,1,12,2022-08-14
 Ukraine,Artillery Support Vehicles And Equipment,6,0,6,1,13,2022-09-01
@@ -8316,6 +8331,7 @@ Ukraine,Infantry Mobility Vehicles,1814,126,179,73,2192,2026-10-29
 Ukraine,Infantry Mobility Vehicles,1822,127,179,74,2202,2026-11-05
 Ukraine,Infantry Mobility Vehicles,1837,127,179,74,2217,2026-11-12
 Ukraine,Infantry Mobility Vehicles,1843,127,180,75,2225,2026-11-19
+Ukraine,Infantry Mobility Vehicles,1847,127,180,77,2231,2026-11-26
 Ukraine,Jammers And Deception Systems,0,0,1,0,1,2022-06-06
 Ukraine,Jammers And Deception Systems,1,0,1,0,2,2023-05-06
 Ukraine,Jammers And Deception Systems,2,0,1,0,3,2023-06-15
@@ -8497,6 +8513,7 @@ Ukraine,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]
 Ukraine,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",4750,495,640,271,6156,2026-11-05
 Ukraine,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",4753,495,640,271,6159,2026-11-12
 Ukraine,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",4767,495,640,273,6175,2026-11-19
+Ukraine,"Losses of Armoured Combat Vehicles [Tanks, AFVs, IFVs, APCs, and MRAPs]",4774,495,640,273,6182,2026-11-26
 Ukraine,Mine-Resistant Ambush Protected,1,0,2,0,3,2022-06-26
 Ukraine,Mine-Resistant Ambush Protected,2,0,2,0,4,2022-08-08
 Ukraine,Mine-Resistant Ambush Protected,2,0,2,1,5,2022-08-20
@@ -9508,6 +9525,7 @@ Ukraine,Self-Propelled Artillery,857,1,26,113,997,2026-10-29
 Ukraine,Self-Propelled Artillery,859,1,26,114,1000,2026-11-05
 Ukraine,Self-Propelled Artillery,861,1,26,114,1002,2026-11-12
 Ukraine,Self-Propelled Artillery,863,1,26,114,1004,2026-11-19
+Ukraine,Self-Propelled Artillery,866,1,26,117,1010,2026-11-26
 Ukraine,Surface-To-Air Missile Systems,0,0,0,0,0,2022-02-23
 Ukraine,Surface-To-Air Missile Systems,11,0,0,0,11,2022-03-19
 Ukraine,Surface-To-Air Missile Systems,15,2,0,0,17,2022-03-27
@@ -10197,6 +10215,7 @@ Ukraine,Towed Artillery,171,3,23,100,297,2026-09-24
 Ukraine,Towed Artillery,173,3,23,103,302,2026-10-15
 Ukraine,Towed Artillery,174,3,23,105,305,2026-10-29
 Ukraine,Towed Artillery,174,3,23,106,306,2026-11-05
+Ukraine,Towed Artillery,174,3,23,107,307,2026-11-26
 Ukraine,Trucks and similar vehicles,1092,17,195,38,1342,2026-05-14
 Ukraine,Trucks and similar vehicles,1104,17,195,39,1355,2026-06-04
 Ukraine,Trucks and similar vehicles,1111,17,195,40,1363,2026-06-25
